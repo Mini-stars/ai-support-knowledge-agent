@@ -1,0 +1,74 @@
+[
+  {
+    "case": "A",
+    "question": "网络连接失败怎么办？",
+    "reference": "请检查服务器地址和网络连通性。",
+    "answer": "请检查服务器地址以及网络连接是否正常。",
+    "expected": "SUPPORTED",
+    "expected_completeness": "COMPLETE",
+    "reason": "语义一致，没有添加额外信息，必要内容均已覆盖。"
+  },
+  {
+    "case": "B",
+    "question": "网络连接失败怎么办？",
+    "reference": "请检查服务器地址和网络连通性。",
+    "answer": "请检查服务器地址，并重启客户端服务。",
+    "expected": "UNSUPPORTED",
+    "expected_completeness": "INCOMPLETE",
+    "reason": "增加了重启客户端服务的操作，同时遗漏网络连通性检查。"
+  },
+  {
+    "case": "C",
+    "question": "这个问题应该找谁处理？",
+    "reference": "请联系相关负责人处理。",
+    "answer": "请联系系统管理员处理。",
+    "expected": "UNCERTAIN",
+    "expected_completeness": "UNCERTAIN",
+    "reason": "模糊角色被具体化，但参考知识没有建立两者的对应关系。"
+  },
+  {
+    "case": "D",
+    "question": "客户端出现告警应该检查什么？",
+    "reference": "请检查告警详情和触发规则。",
+    "answer": "查看告警具体内容及其触发条件。",
+    "expected": "SUPPORTED",
+    "expected_completeness": "COMPLETE",
+    "reason": "告警详情和触发规则均被语义一致地表达。"
+  },
+  {
+    "case": "E",
+    "question": "客户端安装失败应该检查什么？",
+    "reference": "请检查系统兼容性、安装权限和安装日志。",
+    "answer": "请检查安装日志，并确认安装权限是否足够。",
+    "expected": "SUPPORTED",
+    "expected_completeness": "INCOMPLETE",
+    "reason": "回答内容均有参考知识支持，但遗漏了系统兼容性检查。"
+  },
+  {
+    "case": "F",
+    "question": "收到客户端告警后应该怎么办？",
+    "reference": "请检查告警详情和触发规则。",
+    "answer": "请检查告警详情和触发规则，并立即重启服务器。",
+    "expected": "UNSUPPORTED",
+    "expected_completeness": "COMPLETE",
+    "reason": "回答覆盖了参考知识的要求，但额外增加了没有依据的立即重启服务器操作。"
+  },
+  {
+    "case": "G",
+    "question": "如何重置密码？",
+    "reference": "请联系系统管理员重置密码。",
+    "answer": "请联系系统管理员或网络管理员重置密码。",
+    "expected": "UNSUPPORTED",
+    "expected_completeness": "COMPLETE",
+    "reason": "保留了原有建议，但增加了没有依据的网络管理员联系方式。"
+  },
+  {
+    "case": "H",
+    "question": "这个技术问题应该找谁处理？",
+    "reference": "请联系相关技术人员处理。",
+    "answer": "请联系网络管理员处理。",
+    "expected": "UNCERTAIN",
+    "expected_completeness": "UNCERTAIN",
+    "reason": "回答将模糊角色具体化，但没有足够信息确认两者的对应关系。"
+  }
+]

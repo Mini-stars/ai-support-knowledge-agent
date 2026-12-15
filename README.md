@@ -1,3 +1,4 @@
+[English](README.en.md) | 简体中文
 # AI 客服知识库问答原型（RAG + LLM-as-Judge）
 
 基于 Python + Ollama 的**本地客服知识问答原型**，演示从用户问题、Embedding 语义检索、LLM 生成回答，到 Judge 标签评测和 JSONL 结果记录的完整流程。知识未命中时进入人工处理分支（`HANDOFF`）。
